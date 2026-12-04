@@ -10,7 +10,6 @@ except ImportError:
     extra = {'scripts': ["bin/pyflakes"]}
 else:
     extra = {
-        'test_suite': 'pyflakes.test',
         'entry_points': {
             'console_scripts': ['pyflakes = pyflakes.api:main'],
         },
